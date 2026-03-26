@@ -1,0 +1,31 @@
+# --- Java Specific ---
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+
+# --- Build Folders ---
+bin/
+target/
+out/
+
+# --- Database & Config ---
+# Ignore local environment settings
+.env
+*.properties
+*.sql_history
+
+# --- IDE Specific (VS Code, IntelliJ, Eclipse) ---
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.nb-gradle/
+
+# --- OS Specific ---
+Thumbs.db
+.DS_Store
